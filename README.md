@@ -5,7 +5,7 @@ Record daily LeetCode question &amp; solution
 
 | Date |Question | Answer | Explanation | Topic |
 | --- |--------- | ------ | ----------- | --- | 
-| 11/29 |[2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29) | [Answer]() | [Explanation]() | UnionFind |
+| 11/29 |[2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.md) | UnionFind |
 
 
 # Reference
