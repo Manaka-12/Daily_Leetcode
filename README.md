@@ -7,7 +7,7 @@ Record daily LeetCode question &amp; solution
 | --- |--------- | ------ | ----------- | --- | 
 | 11/29 |[2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.md) | UnionFind |
 | 11/30 |[1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/?envType=daily-question&envId=2026-11-30) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1357.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1357.md) | Dictionary |
-| 12/1 |[1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1201.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1201.md) | Binary Search |
+| 12/1 |[1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1201.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1201.md) | Binary Search |
 
 # Reference
 
