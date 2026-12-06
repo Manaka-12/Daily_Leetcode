@@ -12,8 +12,8 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/3 |[1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/?envType=daily-question&envId=2026-12-03) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1203.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1203.md) | Topological Sort |
 | 12/4 |[3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1204.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1204.md) | String |
 | 12/5 |[3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.md) | Stack |
-
-
+| 12/5 |[3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.md) | Stack |
+| 12/6 |[2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question&envId=2026-12-06) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.md) | Graph |
 
 # Reference
 
