@@ -14,6 +14,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/5 |[3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.md) | Stack |
 | 12/5 |[3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1205.md) | Stack |
 | 12/6 |[2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question&envId=2026-12-06) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.md) | Graph |
+| 12/7 |[2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1207.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1207.md) | Math |
 
 # Reference
 
