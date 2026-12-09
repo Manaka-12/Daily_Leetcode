@@ -15,6 +15,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/6 |[2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question&envId=2026-12-06) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1206.md) | Graph |
 | 12/7 |[2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1207.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1207.md) | Math |
 | 12/8 |[2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/description/?envType=daily-question&envId=2026-12-08) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1208.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1208.md) | Prefix Sum |
+| 12/9 |[2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1209.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1209.md) | String |
 
 # Reference
 
