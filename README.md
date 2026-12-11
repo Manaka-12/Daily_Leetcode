@@ -17,6 +17,8 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/8 |[2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/description/?envType=daily-question&envId=2026-12-08) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1208.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1208.md) | Prefix Sum |
 | 12/9 |[2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question&envId=2026-12-09) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1209.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1209.md) | String |
 | 12/10 |[2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/description/?envType=daily-question&envId=2026-12-10) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1210.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1210.md) | HashTable |
+| 12/11 |[3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/?envType=daily-question&envId=2026-12-11) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1211.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1211.md) | Greedy |
+
 
 
 # Reference
