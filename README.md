@@ -21,7 +21,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/12 |[3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/?envType=daily-question&envId=2026-12-12) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1212.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1212.md) | Greedy, Sorting |
 | 12/13 |[1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/description/?envType=daily-question&envId=2026-12-13) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1213.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1213.md) | String |
 | 12/14 |[2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/description/?envType=daily-question&envId=2026-12-14) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1214.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1214.md) | DP |
-
+| 12/15 |[1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/description/?envType=daily-question&envId=2026-12-15) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1215.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1215.md) | Array |
 
 # Reference
 
