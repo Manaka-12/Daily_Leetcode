@@ -3,10 +3,20 @@ Record daily LeetCode question &amp; solution
 Account : [yamamana](https://leetcode.com/u/yamamana/)
 
 
+<details>
+<summary>2026年11月</summary>
+
 | Date |Question | Answer | Explanation | Topic |
 | --- |--------- | ------ | ----------- | --- | 
 | 11/29 |[2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/2076.md) | Union-Find |
 | 11/30 |[1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/?envType=daily-question&envId=2026-11-30) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1357.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Nov/1357.md) | Dictionary |
+
+</details>
+
+## 2026年12月
+
+| Date |Question | Answer | Explanation | Topic |
+| --- |--------- | ------ | ----------- | --- | 
 | 12/1 |[1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1201.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1201.md) | Binary Search |
 | 12/2 |[1202. Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-02) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1202.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1202.md) | Union-Find |
 | 12/3 |[1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/?envType=daily-question&envId=2026-12-03) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1203.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1203.md) | Topological Sort |
@@ -31,6 +41,9 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/22 |[3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question&envId=2026-12-22) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1222.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1222.md) | dictionary |
 | 12/23 |[2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question&envId=2026-12-23) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1223.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1223.md) | String |
 | 12/24 |[319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/description/?envType=daily-question&envId=2026-12-24) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1224.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1224.md) | Math |
+| 12/25 |[672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question&envId=2026-12-25) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1225.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1225.md) | Math |
+| 12/26 |[3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/description/?envType=daily-question&envId=2026-12-26) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1226.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1226.md) | Array |
+| 12/27 |[3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/description/?envType=daily-question&envId=2026-12-27) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1227.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1227.md) | If? |
 
 # Reference
 
