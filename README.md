@@ -44,6 +44,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/25 |[672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question&envId=2026-12-25) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1225.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1225.md) | Math |
 | 12/26 |[3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/description/?envType=daily-question&envId=2026-12-26) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1226.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1226.md) | Array |
 | 12/27 |[3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/description/?envType=daily-question&envId=2026-12-27) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1227.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1227.md) | If? |
+| 12/28 |[3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1228.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1228.md) | Array |
 
 # Reference
 
