@@ -47,6 +47,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/28 |[3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1228.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1228.md) | Array |
 | 12/29 |[3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question&envId=2026-12-29) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1229.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1229.md) | Bit DP |
 | 12/30 |[2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/description/?envType=daily-question&envId=2026-12-30) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1230.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1230.md) | Dictionary |
+| 12/31 |[1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/description/?envType=daily-question&envId=2026-12-31) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1231.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1231.md) | Graph |
 
 # Reference
 
