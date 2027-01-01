@@ -13,7 +13,8 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 
 </details>
 
-## 2026年12月
+<details>
+<summary>2026年12月</summary>
 
 | Date |Question | Answer | Explanation | Topic |
 | --- |--------- | ------ | ----------- | --- | 
@@ -48,6 +49,14 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | 12/29 |[3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question&envId=2026-12-29) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1229.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1229.md) | Bit DP |
 | 12/30 |[2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/description/?envType=daily-question&envId=2026-12-30) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1230.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1230.md) | Dictionary |
 | 12/31 |[1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/description/?envType=daily-question&envId=2026-12-31) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1231.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Dec/1231.md) | Graph |
+
+</details>
+
+## 2027年1月
+
+| Date |Question | Answer | Explanation | Topic |
+| --- |--------- | ------ | ----------- | --- | 
+| 1/1 |[278. First Bad Version](https://leetcode.com/problems/first-bad-version/description/?envType=daily-question&envId=2027-01-01) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0101.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0101.md) | Binary Search |
 
 # Reference
 
