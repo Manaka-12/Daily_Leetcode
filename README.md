@@ -57,6 +57,7 @@ Account : [yamamana](https://leetcode.com/u/yamamana/)
 | Date |Question | Answer | Explanation | Topic |
 | --- |--------- | ------ | ----------- | --- | 
 | 1/1 |[278. First Bad Version](https://leetcode.com/problems/first-bad-version/description/?envType=daily-question&envId=2027-01-01) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0101.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0101.md) | Binary Search |
+| 1/2 |[1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/description/?envType=daily-question&envId=2027-01-02) | [Answer](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0102.py) | [Explanation](https://github.com/Manaka-12/Daily_Leetcode/blob/main/solution/Jan/0102.md) | String |
 
 # Reference
 
